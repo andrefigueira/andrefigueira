@@ -1,7 +1,12 @@
 <!-- The banner and the large type are generated, edit scripts/hero.py or scripts/titles.py and re-run them rather than touching the SVGs -->
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="André Figueira. Principal engineer, game developer, independent researcher, music producer and founder of Voidmode Studios.">
+  <a href="https://3dsolarsystem.online/black-holes/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.svg">
+      <img src="assets/hero.svg" width="100%" alt="André Figueira. Principal engineer, game developer, independent researcher, music producer and founder of Voidmode Studios. Behind the name, the Milky Way passes behind a black hole.">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
