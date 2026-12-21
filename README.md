@@ -17,7 +17,7 @@
   <a href="https://linkedin.com/in/andrefigueira">LinkedIn</a>
 </p>
 
-### I've been shipping software for over 20 years, for the likes of Coca-Cola and Warner Bros.
+### I've been shipping software for over 20 years, for the likes of Coca-Cola and Warner Bros and many more.
 
 That's covered everything from event-driven systems that chew through 7 billion events a year to the ticketing platform behind T.I.'s Trap Music Museum. By day I'm a Principal Engineer at [Eagle Eye](https://eagleeye.com), building the APIs major retailers run their loyalty and promotions on.
 
