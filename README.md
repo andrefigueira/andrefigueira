@@ -67,8 +67,6 @@ The rest of the time I'm making games, putting all of human history on one chart
 
 ## Open source, mostly for AI coding agents
 
-- [**.context**](https://github.com/andrefigueira/.context) is the one most people know me for, with over 250 stars. It's a documentation method that gives AI coding tools the minimum context they need, right when they need it, designed around measured LLM failure modes.
-- [**mnemos**](https://github.com/polyxmedia/mnemos) gives coding agents persistent memory and skills. It's a single Go binary that's MCP-native, with a verifier so you can see exactly what it changes.
 - [**traffic-control**](https://github.com/andrefigueira/traffic-control) is air traffic control for a swarm of Claude Code agents sharing one working tree, so nobody silently overwrites anybody else's work.
 - [**engineering-codex**](https://github.com/andrefigueira/engineering-codex) collects 60+ laws of software engineering, each cited to whoever coined it, installable as a Claude skill so the right law shows up mid-argument.
 - [**mcp-screen**](https://github.com/andrefigueira/mcp-screen) and [**mcp-control**](https://github.com/andrefigueira/mcp-control) give Claude eyes on your screen and hands on your Mac's mouse and keyboard.
